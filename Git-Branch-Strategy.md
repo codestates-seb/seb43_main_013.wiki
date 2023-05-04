@@ -1,0 +1,6 @@
+- `main`
+    - `development`
+        - `fe-dev`
+            - `fe-feat/기능명`
+        - `be-dev`
+            - `be-feat/기능명`
